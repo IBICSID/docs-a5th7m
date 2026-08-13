@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-hf59nv.privatetalks.online/sitemap.xml
